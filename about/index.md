@@ -21,13 +21,19 @@ Prior to working on NLP, I was a bioinformatics researcher studying protein func
 Thanks again for stopping by!
 If you're interested in reaching out, just shoot me an [email](mailto:ljvm2@cam.ac.uk)!
 
-<details markdown="0" open>
-<summary>Short Background</summary>
-<p>
+<details markdown="0">
+<summary>Short Bio (for Talks)</summary>
+<div style="display: flex; gap: 1em; align-items: flex-start;">
+<div style="flex: 0 0 110px; text-align: center;">
+<img src="/assets/Profile_Academic_LJVMiranda.jpg" alt="Photo of Lj V. Miranda" style="width: 110px; display: block; margin-bottom: 0.5em;">
+<a href="/assets/Profile_Academic_LJVMiranda.jpg" download style="display: inline-block; padding: 1px 8px; font: 12px sans-serif; color: #000; text-decoration: none; background: #c0c0c0; border: 2px outset #dfdfdf;">Download photo</a>
+</div>
+<p style="flex: 1; min-width: 0; margin-top: 0;">
 Lj is a <a href="https://www.mmll.cam.ac.uk/people/lester-james-miranda">PhD student</a> at the University of Cambridge, <a href="https://ltl.mmll.cam.ac.uk/">working on multilingual and equitable NLP</a>.
 Before his studies, he has over seven years of industry experience in consulting, open-source software development, and research, including work as a predoctoral researcher at the <a href="https://allenai.org">Allen Institute for AI</a> and an engineer working on spaCy and Prodigy at <a href="https://explosion.ai">Explosion</a>.
 Outside of work, he enjoys <a href="https://ljvmiranda921.github.io/gallery">photography</a> and <a href="https://ljvmiranda921.itch.io">game development</a>.
 </p>
+</div>
 </details>
 
 ## This Blog

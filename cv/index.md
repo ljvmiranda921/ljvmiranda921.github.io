@@ -6,7 +6,9 @@ permalink: /cv/
 ---
 
 *Last updated: October 18, 2026*  
-You can also get the [PDF version](https://storage.googleapis.com/ljvmiranda/cv.pdf){:target="_blank" rel="noopener"} or find me on [Linkedin](https://www.linkedin.com/in/ljvmiranda/){:target="_blank" rel="noopener"}.
+You can also get the PDF version below or find me on [Linkedin](https://www.linkedin.com/in/ljvmiranda/){:target="_blank" rel="noopener"}.
+
+<a href="https://storage.googleapis.com/ljvmiranda/cv.pdf" download target="_blank" rel="noopener" style="display: inline-block; padding: 1px 8px; font: 12px sans-serif; color: #000; text-decoration: none; background: #c0c0c0; border: 2px outset #dfdfdf;">Download CV</a>
 
 ## Education
 {: style="font-size: 1.3em; font-family: 'Vollkorn SC', serif; border-bottom: 1px solid; padding-bottom: 0.1em; margin-bottom: 0.6em;"}
