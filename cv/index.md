@@ -94,5 +94,5 @@ See my [research](/research) page, or the full list of publications on my [Googl
 - Scientific Committee & Trainer. *[IOAI Philippine Team](https://ioaiph.org/)*. 2026.
 - Co-organizer. *[6th Multilingual Representation Learning (MRL) Workshop & Shared Task](https://sigtyp.github.io/ws2026-mrl.html)*. 2026.
 - Election Committee Member (2026&ndash;2029 term). *[SIGSEA](https://www.sigsea.org/)*. 2026.
-- Conference Reviewer: ICLR, COLM, ARR (ACL, EMNLP).
+- Conference Reviewer: ICLR, COLM, ACL Rolling Review (ARR).
 - Journal Reviewer: Philippine Journal of Science (PJS), Philippine Computing Journal (PCJ), Journal of Open Source Software (JOSS).
