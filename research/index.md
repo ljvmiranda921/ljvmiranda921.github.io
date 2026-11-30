@@ -12,7 +12,7 @@ I study **edge language models**---small models that can run on commodity device
 I'm a strong proponent of *data-centric NLP*. 
 Models are a reflection of the data they were trained on,
 so it is important that the way we collect and generate datasets reflect the values we want to see.
-I also believe that data quality is a compute multiplier: high-quality data provides more signal per token, enabling us to build smaller yet more capable models.
+I also believe that data quality is a compute multiplier: high-quality data provides more signal per token, enabling us to build smaller yet smarter models.
 
 Currently, I'm thinking about how we can start with the *actual needs* of Global South communities and work our way backwards to *right-size* our technical interventions.
 
