@@ -22,6 +22,14 @@ title: News
 </style>
 
 <div class="news-item">
+<p><span class="date">**Dec 2026**</span>: New preprint: introducing [DataSmith](https://arxiv.org/abs/2612.04691), a data generation framework that combines longstanding approaches in multilingual data creation and agentic research capabilities of modern LMs.</p>
+</div>
+
+<!-- <div class="news-item">
+<p><span class="date">**Dec 2026**</span>: Will give a talk to the RISE Research Institutes of Sweden's Learning Machines Seminar on [Language AI for the Edge: A Data Centric Approach](https://www.ri.se/en/artificial-intelligence/lester-james-miranda-language-ai-for-the-edge-a-data-centric-approach). Update: watch the talk here!</p>
+</div> -->
+
+<div class="news-item">
 <p><span class="date">**Nov 2026**</span>: Gave a talk to Philippine Science High School's AI & Data Science Club on ["5 Myths About Doing Philippine NLP Research."](https://youtu.be/80M0TJ6rgns?si=bc8Htk0UaTSHByON) I enjoyed sharing my work to this next generation of scientists!</p>
 </div>
 
@@ -41,9 +49,9 @@ title: News
 <p><span class="date">**Jun 2026**</span>: I am part of the Scientific Committee of the [Philippine Team](https://ioaiph.org/) for the [International Olympiad for Artificial Intelligence](https://ioai-official.org/). I also gave a training lecture for NLP (see [lecture materials](https://ljvmiranda921.github.io/ioaiph26-nlp/)). Go Team PH!</p>
 </div>
 
-<div class="news-item">
+<!-- <div class="news-item">
 <p><span class="date">**May 2026**</span>: Gave a talk at the [Analytics and AI Association of the Philippines](https://www.aap.ph/) about [FilBench](/projects/2025/08/21/filbench/) and on what it takes to build Filipino-centric LLMs [(slides)](https://docs.google.com/presentation/d/1KOdSsFsk8io59bKRzwU-4u1iFNxDumlSNLQfUYgbTfU/edit?usp=sharing). Here's [some notes](/notebook/2026/05/23/on-what-it-takes/) from my talk.</p>
-</div>
+</div> -->
 
 <!-- <div class="news-item">
 <p><span class="date">**May 2026**</span>: Proud to release our [survey on multilingual edge models](https://arxiv.org/abs/2604.21637) (check the [website](/multilinguality-at-the-edge/)!). If you know me, I care a lot about AI in the Global South, I'd like to continue doing these types of sociotechnical research, so reach out if you wanna chat!</p>
