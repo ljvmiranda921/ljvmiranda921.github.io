@@ -22,7 +22,7 @@ title: News
 </style>
 
 <div class="news-item">
-<p><span class="date">**Dec 2026**</span>: Will give a talk to the RISE Research Institutes of Sweden's Learning Machines Seminar on [<i>Language AI for the Edge: A Data Centric Approach</i>](https://www.ri.se/en/artificial-intelligence/lester-james-miranda-language-ai-for-the-edge-a-data-centric-approach).</p>
+<p><span class="date">**Dec 2026**</span>: Gave a talk at the RISE Research Institutes of Sweden's Learning Machines Seminar on [<i>Language AI for the Edge: A Data Centric Approach</i>](https://www.ri.se/en/artificial-intelligence/lester-james-miranda-language-ai-for-the-edge-a-data-centric-approach).</p>
 </div>
 
 <div class="news-item">
