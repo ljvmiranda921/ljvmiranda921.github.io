@@ -26,7 +26,7 @@ title: News
 </div>
 
 <div class="news-item">
-<p><span class="date">**Dec 2026**</span>: New preprint: introducing [<i>DataSmith</i>](https://arxiv.org/abs/2612.04691), a data generation framework that combines longstanding approaches in multilingual data creation and agentic research capabilities of modern LMs.</p>
+<p><span class="date">**Dec 2026**</span>: New preprint! Introducing [<i>DataSmith</i>](https://arxiv.org/abs/2612.04691), a data generation framework that combines longstanding approaches in multilingual data creation and agentic research capabilities of modern LMs.</p>
 </div>
 
 <div class="news-item">
