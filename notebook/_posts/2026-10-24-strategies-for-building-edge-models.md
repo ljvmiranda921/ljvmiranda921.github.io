@@ -2,7 +2,7 @@
 layout: post
 type: post
 title: "Strategies for Building Edge LMs"
-date: 2026-10-24
+date: 2027-05-24
 category: notebook
 comments: true
 author: "LJ V. MIRANDA"
@@ -20,7 +20,7 @@ These models pack billions of parameters to help them perform complicated calcul
 These models are "large" and rightfully so: the smallest models being released right now are in the range of 7B--27B parameters, requiring tons of storage and RAM.
 Running these models in full-precision on a consumer hardware is nigh impossible.
 
-In a [survey I wrote](https://arxiv.org/abs/2604.21637) a few months ago, I looked into some scenarios where hardware constraints are more apparent, thereby restricting access to language models.
+In a [survey I wrote last year](https://arxiv.org/abs/2604.21637), I looked into some scenarios where hardware constraints are more apparent, thereby restricting access to language models.
 Unfortunately, we find a lot of these scenarios in the Global South.
 For example, the devices people own are mostly low-end (an entry-level phone can cost up to 48% of monthly income), and Internet access is limited in many of the most linguistically diverse countries (e.g., Nigeria and Chad), so neither on-device nor cloud inference is a given.
 
