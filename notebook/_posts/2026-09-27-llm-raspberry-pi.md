@@ -1,7 +1,7 @@
 ---
 layout: post
 type: post
-title: "Edge LM Devlog: Running a language model on a Raspberry Pi 5"
+title: "Running a language model on a Raspberry Pi 5"
 date: 2026-09-27
 category: notebook
 comments: true

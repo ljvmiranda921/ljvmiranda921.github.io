@@ -6,7 +6,9 @@ permalink: /cv/
 ---
 
 *Last updated: October 18, 2026*  
-You can also get the [PDF version](https://storage.googleapis.com/ljvmiranda/cv.pdf){:target="_blank" rel="noopener"} or find me on [Linkedin](https://www.linkedin.com/in/ljvmiranda/){:target="_blank" rel="noopener"}.
+You can also get the PDF version below or find me on [Linkedin](https://www.linkedin.com/in/ljvmiranda/){:target="_blank" rel="noopener"}.
+
+<a href="https://storage.googleapis.com/ljvmiranda/cv.pdf" download target="_blank" rel="noopener" style="display: inline-block; padding: 1px 8px; font: 12px sans-serif; color: #000; text-decoration: none; background: #c0c0c0; border: 2px outset #dfdfdf;">Download CV</a>
 
 ## Education
 {: style="font-size: 1.3em; font-family: 'Vollkorn SC', serif; border-bottom: 1px solid; padding-bottom: 0.1em; margin-bottom: 0.6em;"}
@@ -79,6 +81,8 @@ See my [research](/research) page, or the full list of publications on my [Googl
 ## Invited Talks
 {: style="font-size: 1.3em; font-family: 'Vollkorn SC', serif; border-bottom: 1px solid; padding-bottom: 0.1em; margin-bottom: 0.6em;"}
 
+- [Language AI for the Edge - A Data Centric Approach](https://youtu.be/cCm1IoX2-UQ?is=dAKp9oxImpQrW7AT). *RISE Research Institutes of Sweden (Learning Machines Seminar)*. Hosted by Dr. Olof Mogren. 2026.
+- [5 Myths About Doing Philippine NLP Research](https://youtu.be/80M0TJ6rgns?si=bc8Htk0UaTSHByON). *Philippine Science High School - Main*. Hosted by Tomorrow - PSHS AI & Data Science Club. 2026.
 - [NLP Seminar for the Philippine Team at the International Olympiad in AI](/ioaiph26-nlp/). *Philippine AI Olympiad Team*. Hosted by Martin Gomez. 2026.
 - [Gumagana ba talaga 'yan sa Filipino? Evaluating and Building Language Models for the Philippines](https://docs.google.com/presentation/d/1KOdSsFsk8io59bKRzwU-4u1iFNxDumlSNLQfUYgbTfU/edit?usp=sharing). *Analytics & AI Association of the Philippines*. Hosted by Michelle Alarcon. 2026.
 - [Artisanal Filipino Resources in the Age of LLMs](https://youtu.be/oY-uQ66z3Ss?si=WOMSfIbhObsOFclH). *De La Salle University, Manila (Graduate Seminar)*. Hosted by Dr. Charibeth Cheng. 2024.
@@ -91,5 +95,5 @@ See my [research](/research) page, or the full list of publications on my [Googl
 - Scientific Committee & Trainer. *[IOAI Philippine Team](https://ioaiph.org/)*. 2026.
 - Co-organizer. *[6th Multilingual Representation Learning (MRL) Workshop & Shared Task](https://sigtyp.github.io/ws2026-mrl.html)*. 2026.
 - Election Committee Member (2026&ndash;2029 term). *[SIGSEA](https://www.sigsea.org/)*. 2026.
-- Conference Reviewer: ICLR, COLM, ARR (ACL, EMNLP).
+- Conference Reviewer: ICLR, COLM, ACL Rolling Review (ARR).
 - Journal Reviewer: Philippine Journal of Science (PJS), Philippine Computing Journal (PCJ), Journal of Open Source Software (JOSS).
